@@ -1,1 +1,1 @@
-[]
+[{"items":[{"id":"m2","name":"Margherita Pizza","price":"12.99","description":"A classic pizza with fresh mozzarella, tomatoes, and basil on a thin and crispy crust.","image":"images/margherita-pizza.jpg","quantity":1}],"customer":{"name":"test","email":"test@gmail.com","street":"test street","postal-code":"355476","city":"remote"},"id":"586.778673742924"}]
